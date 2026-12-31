@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-12-31",
+  "note": "Short paraphrases, not the legal text. The accountant must read the linked source and check for later amendments.",
+  "sources": {
+    "GST": {"title": "General Sales Tax Law No. 6 of 1994 (English copy, ISTD website)", "url": "https://istd.gov.jo/ebv4.0/root_storage/en/eb_list_page/gst_law.pdf"},
+    "DEL": {"title": "Deloitte Jordan Highlights 2026", "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-jordanhighlights-2026.pdf"}
+  },
+  "references": [
+    {"id": "GST-6", "source": "GST", "place": "Article 6(a)", "text": "The general sales tax rate is 16% of the value of goods and services supplied or imported.", "keywords": "standard rate percentage services stated tax calculated wrong نسبة ضريبة المبيعات العامة"},
+    {"id": "GST-7A", "source": "GST", "place": "Article 7(a)", "text": "Exports, supplies to free zones and Schedule 2 goods are zero-rated.", "keywords": "export exports zero rate abroad صادرات تصدير صفر"},
+    {"id": "GST-7B", "source": "GST", "place": "Article 7(b)", "text": "Goods and services listed in Schedule 3 are exempt from sales tax.", "keywords": "exempt exemption medical education معفى إعفاء معفاة"},
+    {"id": "GST-S5", "source": "GST", "place": "Schedule 5", "text": "Goods listed in Schedule 5 are taxed at 4%.", "keywords": "reduced rate food four percent نسبة مخفضة غذاء"},
+    {"id": "GST-16", "source": "GST", "place": "Article 16", "text": "General sales tax returns cover two-month periods; special tax returns cover one month.", "keywords": "return filing period deadline declaration إقرار موعد تقديم فترة ضريبية"},
+    {"id": "GST-18", "source": "GST", "place": "Article 18", "text": "Registered persons must issue tax invoices as the executive instructions specify. Records are kept for five years.", "keywords": "invoice supplier tax id missing supporting documents records keep فاتورة ضريبية سجلات احتفاظ الرقم الضريبي"},
+    {"id": "GST-19A", "source": "GST", "place": "Article 19(a)", "text": "A registered person may credit tax charged on returned supplies.", "keywords": "credit note negative returned goods refund إشعار دائن مرتجع مرتجعات"},
+    {"id": "GST-19C", "source": "GST", "place": "Article 19(c)", "text": "A registered person may deduct general tax paid on purchases and imports, except Schedule 4 items.", "keywords": "input tax deduct deduction deductible purchase purchases خصم ضريبة المدخلات المشتريات"},
+    {"id": "GST-20", "source": "GST", "place": "Article 20", "text": "Refund cases include tax on exports, tax paid by mistake, and deductible input tax not credited for over six months. Refunds are due within three months of the claim.", "keywords": "refund claim repay mistake رد استرداد الضريبة"},
+    {"id": "DEL-CIT", "source": "DEL", "place": "Corporate income tax table (2024 figures)", "text": "Most sectors pay 20% income tax plus a 1% national contribution. Banks pay 35% plus 3%. Telecommunications and insurance pay 24% plus 2%.", "keywords": "income tax corporate rate profit company national contribution bank ضريبة الدخل الشركات المساهمة الوطنية بنك"},
+    {"id": "DEL-LOSS", "source": "DEL", "place": "Loss carryforward", "text": "Approved tax losses can be carried forward for up to five years and cannot be carried back.", "keywords": "loss losses carry forward خسارة خسائر تدوير"},
+    {"id": "DEL-REG", "source": "DEL", "place": "Sales tax registration", "text": "Businesses with taxable turnover above JOD 30,000 a year must register for sales tax.", "keywords": "register registration threshold turnover تسجيل حد التسجيل"}
+  ]
+}

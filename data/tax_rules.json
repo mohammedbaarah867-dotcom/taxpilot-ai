@@ -1,0 +1,30 @@
+{
+  "version": "2026.12-final",
+  "currency": "JOD",
+  "note": "16%, 4%, export and income-tax rates checked on 2026-12-31 (see tax_references.json). Which category belongs to which schedule is NOT verified.",
+  "sales_tax": {
+    "standard": 0.16,
+    "reduced_4": 0.04,
+    "zero": 0.0,
+    "exempt": 0.0
+  },
+  "category_to_rate": {
+    "electronics": "standard",
+    "services": "standard",
+    "office_supplies": "standard",
+    "consulting": "standard",
+    "basic_food": "reduced_4",
+    "exports": "zero",
+    "medical": "exempt",
+    "education": "exempt"
+  },
+  "income_tax": {
+    "corporate_rate": 0.20,
+    "national_contribution_rate": 0.01,
+    "note": "Rate for most sectors (not banks, telecom, insurance, mining, electricity). Profit is only sales - purchases, so this is an estimate."
+  },
+  "audit": {
+    "large_invoice_threshold": 5000,
+    "round_amount_min": 1000
+  }
+}
